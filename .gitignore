@@ -1,0 +1,12 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+
+# Secrets / local state (defensive — real state lives in ~/.imessage-to-attio/)
+.env
+*.env

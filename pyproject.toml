@@ -1,0 +1,22 @@
+[project]
+name = "imessage-to-attio"
+version = "0.1.0"
+description = "Diarize local Mac iMessages with business contacts into Attio person notes."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+keywords = ["imessage", "attio", "crm", "macos", "diarize"]
+dependencies = ["httpx>=0.27"]
+
+[project.scripts]
+imessage-to-attio = "imessage_to_attio:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+only-include = ["imessage_to_attio.py"]
+
+[tool.hatch.build.targets.wheel.sources]
+"imessage_to_attio.py" = "imessage_to_attio.py"
