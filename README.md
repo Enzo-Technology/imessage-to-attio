@@ -117,5 +117,15 @@ per day, and a failure mid-run never re-posts days already done.
 - The API key lives in one `~/.imessage-to-attio/.env` file (mode 600), never in
   the scheduled job.
 
+## Credits
+Message decoding is done by
+**[`imessage-exporter`](https://github.com/ReagentX/imessage-exporter)** by
+[ReagentX](https://github.com/ReagentX) (Christopher Sardegna) — a robust, offline
+Rust tool that handles Apple's `typedstream`/`attributedBody` format across macOS
+versions. This project shells out to it; huge thanks for the heavy lifting.
+`imessage-exporter` is licensed GPL-3.0; it is invoked as a separate binary, not
+linked or redistributed here.
+
 ## License
 MIT — see [LICENSE](LICENSE).
+
